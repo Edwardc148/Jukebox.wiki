@@ -1,14 +1,4 @@
 
-
-
-
-
-1. 
-1. 
-
-
-
-
 ### MVP List 
 
 1. Creating a new user / Being able to login / Guest Demo
