@@ -1,6 +1,6 @@
 Welcome to the Jukebox wiki!
 
-+[MVP](MVP)
+-[MVP](MVP)
 +[Components Hierarchy](Components Hierarchy)
 +[Schema](Schema)
 +[Sample State](Sample State)
