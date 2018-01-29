@@ -5,7 +5,7 @@
 ![Station Table](https://github.com/Edwardc148/Markups/blob/master/Station%20Schema.png)
 
 ### Station Song Joins Table
-https://github.com/Edwardc148/Markups/blob/master/Station%20Song%20Joins%20Table%20Schema.png
+![Join Table](https://github.com/Edwardc148/Markups/blob/master/Station%20Song%20Joins%20Table%20Schema.png)
 
 ### Song Table
 ![Song Table](https://github.com/Edwardc148/Markups/blob/master/Song%20Schema.png)
