@@ -1,8 +1,10 @@
-Welcome to the Jukebox wiki!
+This is a instructional clone of Pandora aka 'Jukebox'
 
--[MVP List](MVP)
--[Components Hierarchy](Components Hierarchy)
--[Schema](Schema)
-+[Sample State](Sample State)
-+[Wireframes](Wireframes)
+# Jukebox Proposal
++ [MVP List](mvp-list)
++ [Schema](schema)
++ [Routes](routes)
++ [Sample State](sample-state)
++ [Component Hierarchy](component-hierarchy)
++ [Wireframes](wireframes)
 
