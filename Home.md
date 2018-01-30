@@ -1,4 +1,5 @@
-This is a instructional clone of Pandora aka 'Jukebox'
+This is a instructional clone of Pandora aka 'Jukebox'.
+It will require the use of Ruby on Rails backend with React/Redux on the frontend
 
 # Jukebox Proposal
 + [MVP List](mvp-list)
