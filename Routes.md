@@ -13,9 +13,9 @@
 + POST '/api/stations' from the StationsController#create in order to create a new station for a user
 + DELETE '/api/station/:id' from the StationController#destroy in order to delete an entire station
 + GET '/api/station/:id' from the StationController#show in order to show the now playing page
-### Artist
-+ GET '/api/artist/:id' to receive
 
+### Bonus: Artist
++ GET '/api/artist/:id' to receive artist show page
 
 #Frontend Routes
 + /login
