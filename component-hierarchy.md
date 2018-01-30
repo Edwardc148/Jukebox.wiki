@@ -30,7 +30,7 @@
        + State: user
    - Components if logged out 
      - SessionFormContainer + SessionForm
-       + Route: /#/signup or /#/login
+       + Route: /signup or /login
       
 
 ## Footer
