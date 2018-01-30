@@ -20,4 +20,4 @@
    - Smooth bug-free navigation
    - Adequate and appropriate seeds to demonstrate the feature
 + BONUS: Liking a station or Artist show page
-+ BONUS: Add
++ BONUS: Add lyrics to songs
