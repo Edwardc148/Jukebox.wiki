@@ -18,9 +18,9 @@
          + There will be a button to show a login page if the user already has an account
 
 ## Main Page 
-   - Components 
+   - Components if logged in
      - StationsIndexContainer + StationsIndex + StationsIndexItem
-       + Route: /#/stations is the default page after logging in
+       + Route: /#/stations is the default page after logging in!
        + State: stations and users
      - StationsShowContainer + StationsShow
        + Route: /#/station/:id is the show page
@@ -28,6 +28,10 @@
      - UserProfileContainer + UserProfile
        + Route: /#/user/:id
        + State: user
+   - Components if logged out 
+     - SessionFormContainer + SessionForm
+       + Route: /#/signup or /#/login
+      
 
 ## Footer
    - Components 
