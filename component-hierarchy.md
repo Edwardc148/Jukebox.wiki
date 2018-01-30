@@ -20,10 +20,10 @@
 ### Main Page 
     - Components 
 
-### Footer
-    - Components 
-      - MediaPlayerContainer + MediaPlayerButtons 
-        - If logged in
-          + The Media Player footer will show ( <<  ||  >> ) as well as links to my Github and LinkedIn
-        - If logged out
-          + The footer will only show links to my Github and LinkedIn
+## Footer
+   - Components 
+     - MediaPlayerContainer + MediaPlayerButtons 
+       - If logged in
+         + The Media Player footer will show ( <<  ||  >> ) as well as links to my Github and LinkedIn
+       - If logged out
+         + The footer will only show links to my Github and LinkedIn
