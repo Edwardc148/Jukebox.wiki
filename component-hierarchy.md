@@ -1,4 +1,4 @@
-##Functional Component Hierarchy
+## Functional Component Hierarchy
   - Root 
     - App 
       - Navigation Bar 
@@ -9,5 +9,7 @@
     - Components 
 
 ### Main Page 
+    - Components 
 
 ### Footer
+    - Components 
