@@ -48,5 +48,7 @@ Sample State
     email: "edward@gmail.com"
   }
   playback: {
+    current_song: 4,
+    queue: [5, 6, 7]
   }
 }
