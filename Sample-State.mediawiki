@@ -47,4 +47,6 @@ Sample State
     id: 1,
     email: "edward@gmail.com"
   }
+  playback: {
+  }
 }
